@@ -15,11 +15,11 @@
             "id": 21938243,
             "language": "Rust",
             "license": "CC0-1.0",
-            "last_commit": "2026-11-28T20:46:18Z",
+            "last_commit": "2026-11-29T19:07:17Z",
             "open_issues": 8,
             "owner": "rust-unofficial",
             "repo": "awesome-rust",
-            "stars": 60890,
+            "stars": 60918,
             "topics": [
               "awesome",
               "rust"
@@ -43,7 +43,7 @@
             "open_issues": 105,
             "owner": "smartcontractkit",
             "repo": "full-blockchain-solidity-course-js",
-            "stars": 14039,
+            "stars": 14042,
             "topics": [
               "alchemy",
               "blockchain",
@@ -85,7 +85,7 @@
             "open_issues": 225,
             "owner": "smartcontractkit",
             "repo": "full-blockchain-solidity-course-py",
-            "stars": 11216,
+            "stars": 11215,
             "topics": [
               "blockchain",
               "chainlink",
@@ -111,10 +111,10 @@
             "language": "Python",
             "license": "NOASSERTION",
             "last_commit": "2026-11-03T17:59:50Z",
-            "open_issues": 23,
+            "open_issues": 24,
             "owner": "OffcierCia",
             "repo": "DeFi-Developer-Road-Map",
-            "stars": 10899,
+            "stars": 10901,
             "topics": [
               "awesome",
               "awesome-list",
@@ -142,11 +142,11 @@
             "id": 62893187,
             "language": null,
             "license": null,
-            "last_commit": "2026-11-18T09:01:46Z",
-            "open_issues": 15,
+            "last_commit": "2026-11-29T13:26:30Z",
+            "open_issues": 10,
             "owner": "bkrem",
             "repo": "awesome-solidity",
-            "stars": 7079,
+            "stars": 7080,
             "topics": [
               "awesome",
               "awesome-list",
@@ -205,11 +205,11 @@
             "id": 501990676,
             "language": "Solidity",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T03:01:17Z",
-            "open_issues": 6,
+            "last_commit": "2026-11-29T03:01:07Z",
+            "open_issues": 5,
             "owner": "SunWeb3Sec",
             "repo": "DeFiHackLabs",
-            "stars": 6852,
+            "stars": 6853,
             "topics": [
               "defi",
               "ethereum",
@@ -305,7 +305,7 @@
             "open_issues": 133,
             "owner": "coinpride",
             "repo": "CryptoList",
-            "stars": 4493,
+            "stars": 4492,
             "topics": [
               "altcoins",
               "api",
@@ -373,7 +373,7 @@
             "open_issues": 5,
             "owner": "Scanate",
             "repo": "EthList",
-            "stars": 3870,
+            "stars": 3869,
             "topics": [
               "bitcoin",
               "blockchain",
@@ -408,7 +408,7 @@
             "open_issues": 60,
             "owner": "nakov",
             "repo": "Practical-Cryptography-for-Developers-Book",
-            "stars": 3846,
+            "stars": 3848,
             "topics": [
               "aes",
               "asymmetric-ciphers",
@@ -526,7 +526,7 @@
             "open_issues": 2,
             "owner": "fravoll",
             "repo": "solidity-patterns",
-            "stars": 3324,
+            "stars": 3325,
             "topics": [
               "smart-contract",
               "solidity",
@@ -631,7 +631,7 @@
             "open_issues": 61,
             "owner": "crytic",
             "repo": "building-secure-contracts",
-            "stars": 2489,
+            "stars": 2487,
             "topics": []
           },
           "first_seen": "2026-08-29T00:01:10.925Z"
@@ -686,7 +686,7 @@
             "open_issues": 6,
             "owner": "immunefi-team",
             "repo": "Web3-Security-Library",
-            "stars": 2208,
+            "stars": 2210,
             "topics": []
           },
           "first_seen": "2026-08-29T00:01:10.925Z"
@@ -728,7 +728,7 @@
             "open_issues": 2,
             "owner": "SunWeb3Sec",
             "repo": "DeFiVulnLabs",
-            "stars": 1986,
+            "stars": 1987,
             "topics": [
               "defi",
               "ethereum",
@@ -927,7 +927,7 @@
             "open_issues": 5,
             "owner": "dcbuild3r",
             "repo": "blockchain-development-guide",
-            "stars": 1342,
+            "stars": 1340,
             "topics": [
               "blockchain-development",
               "decentralized-finance",
@@ -1007,7 +1007,7 @@
             "language": null,
             "license": null,
             "last_commit": "2025-08-28T14:42:04Z",
-            "open_issues": 1369,
+            "open_issues": 1370,
             "owner": "arddluma",
             "repo": "awesome-list-rpc-nodes-providers",
             "stars": 917,
@@ -1539,7 +1539,7 @@
             "open_issues": 2,
             "owner": "scaffold-eth",
             "repo": "scaffold-eth",
-            "stars": 9028,
+            "stars": 9027,
             "topics": [
               "buidler",
               "create-react-app",
@@ -1600,7 +1600,7 @@
             "open_issues": 15,
             "owner": "ethereum-boilerplate",
             "repo": "ethereum-boilerplate",
-            "stars": 4126,
+            "stars": 4128,
             "topics": [
               "bsc-boilerplate",
               "dapp-boilerplate",
@@ -1695,7 +1695,7 @@
             "open_issues": 19,
             "owner": "solana-labs",
             "repo": "dapp-scaffold",
-            "stars": 1811,
+            "stars": 1812,
             "topics": []
           },
           "first_seen": "2026-08-29T00:01:10.925Z"
@@ -1754,7 +1754,7 @@
             "open_issues": 14,
             "owner": "alchemyplatform",
             "repo": "create-web3-dapp",
-            "stars": 906,
+            "stars": 907,
             "topics": [
               "alchemysdk",
               "create-next-app",
@@ -2213,7 +2213,7 @@
             "open_issues": 195,
             "owner": "bitcoinbook",
             "repo": "bitcoinbook",
-            "stars": 25361,
+            "stars": 25362,
             "topics": [
               "bitcoin",
               "bitcoin-api",
@@ -2240,7 +2240,7 @@
             "open_issues": 1,
             "owner": "ethereumbook",
             "repo": "ethereumbook",
-            "stars": 21554,
+            "stars": 21555,
             "topics": [
               "blockchain",
               "book",
@@ -2316,7 +2316,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T22:09:03.546Z",
+    "last_updated": "2026-11-29T22:09:55.254Z",
     "original_repository_info": {
       "archived": false,
       "description": "The contents of this repository will help you launch a career in Blockchain development. How to deploy Smart contracts on Ethereum, build DApps, DeFi, DAO, NFT and Token protocol.",
@@ -2328,7 +2328,7 @@
       "open_issues": 15,
       "owner": "frankiefab100",
       "repo": "Blockchain-Development-Resources",
-      "stars": 1575,
+      "stars": 1576,
       "topics": [
         "awesome-list",
         "awesome-readme",
